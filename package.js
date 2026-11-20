@@ -15,9 +15,9 @@ Package.registerBuildPlugin({
   npmDependencies: {
     "source-map": "0.7.4",
     "lru-cache": "11.0.0",
-    "postcss": "8.4.39",
+    "postcss": "8.5.33",
     "autoprefixer": "10.4.19",
-    "@babel/runtime": "7.24.8"
+    "@babel/runtime": "7.29.14"
   },
   sources: [
     'plugin/minify-css.js'
